@@ -2,24 +2,27 @@ public class Main {
     public static void main(String[] args) {
         Student s1 = new Student("Anel", "2609", "Computer Science");
         Student s2 = new Student("Aigerim", "2614", "Information Systems");
-        Student s3 = new Student("Temirlan", "2609", "Data Science");
+        Student s3 = new Student("Temirlan", "2605", "Data Science");
         Student s4 = new Student("Kamila", "2618", "Software Engineering");
         Student s5 = new Student("Erasyl", "2623", "Artificial Intelligence");
 
-        s1.updateGPA(3.75);
+        s1.updateGPA(4.0);
         s1.addCredits(20);
 
         s2.updateGPA(3.15);
-        s2.addCredits(20);
+        s2.addCredits(35);
 
         s3.updateGPA(3.90);
-        s3.addCredits(20);
+        s3.addCredits(42);
 
         s4.updateGPA(2.85);
-        s4.addCredits(20);
+        s4.addCredits(28);
 
         s5.updateGPA(3.55);
-        s5.addCredits(20);
+        s5.addCredits(30);
+
+        s1.updateGPA(5.0);     // invalid GPA
+        s1.addCredits(-10);    // invalid credits
 
         System.out.println(s1);
         System.out.println(s2);
