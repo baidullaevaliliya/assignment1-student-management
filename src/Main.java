@@ -30,7 +30,7 @@ public class Main {
         System.out.println(s4);
         System.out.println(s5);
 
-        Course course = new Course("Object-Oriented Programming", "Assel Serikkyzy", 4);
+        Course course = new Course("Object-Oriented Programming", "Aidynkyzy Aidana", 4);
         course.addStudent(s1, 0);
         course.addStudent(s2, 1);
         course.addStudent(s3, 2);
