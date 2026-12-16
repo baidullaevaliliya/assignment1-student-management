@@ -17,7 +17,7 @@ java Main
 ```
 ## D. Screenshots
 ![Program Output](docs/screenshots/output.png)
-The screenshot above demonstrates the console output of the program: individual student records, invalid index error handling, course summary (enrolled=4/4), average GPA, highest-credit student, top GPA student, honors student count, and total earned credits.
+The screenshot above demonstrates the console output of the program: validation error messages for an invalid GPA (5.0) and invalid credits (-10), individual student records, invalid index error handling (index 99), course summary (students=4/4), average GPA, highest-credit student, top GPA student, honors student count (3), and total earned credits (155).
 ## E. Reflection Section
 Through this assignment, I learned how to structure a Java program into modular classes and apply encapsulation to protect object fields from invalid data such as out-of-range GPAs or negative credits. One of the main challenges was safely handling null elements and out-of-bounds array indices inside the Course class without causing runtime errors.
 Using encapsulation and OOP principles makes the code cleaner, safer, and easier to debug, extend, and maintain. Because each class manages its own state and validation logic, changes or debugging can be done locally without breaking the rest of the application.
